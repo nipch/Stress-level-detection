@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+uvicorn[standard]
+pillow
+opencv-python-headless
+tensorflow
+numpy
+python-multipart
+aiofiles

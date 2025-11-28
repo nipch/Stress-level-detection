@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Deteksi Stres</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <div class="max-w-4xl mx-auto p-6">
+
+    <h1 class="text-3xl font-bold text-center text-gray-800 mb-8">Laporan Analisis Tingkat Stres</h1>
+
+    <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+      <h2 class="text-xl font-semibold text-gray-700 mb-4">Ringkasan Analisis</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <p class="text-gray-600">Emosi Dominan:</p>
+          <p id="dominant-emotion" class="text-2xl font-bold text-blue-600"></p>
+          
+          <p class="text-gray-600 mt-4">Rata-rata Tingkat Stres:</p>
+          <p id="avg-stress" class="text-2xl font-bold"></p>
+          
+          <p class="text-gray-600 mt-4">Total Frame Dianalisis:</p>
+          <p id="total-frames" class="text-2xl font-bold text-gray-800"></p>
+        </div>
+        
+        <div>
+          <p class="text-gray-600">Tingkat Stres Tertinggi:</p>
+          <p id="max-stress" class="text-2xl font-bold text-red-600"></p>
+          
+          <p class="text-gray-600 mt-4">Tingkat Stres Terendah:</p>
+          <p id="min-stress" class="text-2xl font-bold text-green-600"></p>
+          
+          <p class="text-gray-600 mt-4">Durasi Analisis:</p>
+          <p id="duration" class="text-2xl font-bold text-gray-800"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+      <h2 class="text-xl font-semibold text-gray-700 mb-4">Distribusi Emosi</h2>
+      <div class="w-full h-64">
+        <canvas id="emotion-chart"></canvas>
+      </div>
+    </div>
+
+    <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+      <h2 class="text-xl font-semibold text-gray-700 mb-4">Interpretasi Tingkat Stres</h2>
+      <div id="stress-interpretation" class="p-4 rounded-lg"></div>
+    </div>
+
+    <div class="mt-6 text-center">
+      <a href="CameraPage.html" class="py-2 px-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">Kembali ke Kamera</a>
+    </div>
+
+  </div>
+
+  <script src="reportPage.js"></script>
+
+</body>
+</html>

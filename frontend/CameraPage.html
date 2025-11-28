@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendeteksi Tingkat Stres</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <div class="max-w-2xl mx-auto p-6">
+
+    <h1 class="text-3xl font-bold text-center text-gray-800 mb-8">Pendeteksi Tingkat Stres</h1>
+
+    <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+      <div class="flex justify-center space-x-4 mb-4">
+        <button id="timed-mode-btn" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">Mode Waktu</button>
+        <button id="manual-mode-btn" class="px-4 py-2 bg-gray-400 text-white rounded-lg hover:bg-gray-500 transition">Mode Manual</button>
+      </div>
+    </div>
+
+    <div id="timed-controls" class="bg-white p-6 rounded-lg shadow-md mb-6">
+      <label for="time-input" class="block text-lg font-semibold text-gray-700 mb-2">Masukkan Waktu Pengamatan (detik):</label>
+      <input id="time-input" type="number" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Contoh: 10" min="1">
+      <div class="flex justify-center mt-4">
+        <button id="start-btn" class="py-2 px-6 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">Mulai Deteksi</button>
+      </div>
+    </div>
+
+    <div id="manual-controls" class="bg-white p-6 rounded-lg shadow-md mb-6 hidden">
+      <div class="flex justify-center space-x-4">
+        <button id="manual-start-btn" class="py-2 px-6 bg-green-600 text-white rounded-lg hover:bg-green-700 transition">Start</button>
+        <button id="manual-stop-btn" class="py-2 px-6 bg-red-600 text-white rounded-lg hover:bg-red-700 transition disabled:bg-gray-400" disabled>Stop</button>
+      </div>
+    </div>
+
+    <div class="mt-6 text-center">
+      <p id="countdown" class="text-2xl font-bold text-gray-800">00:00</p>
+      <p id="session-timer" class="text-lg text-gray-600 hidden">Waktu sesi: <span id="session-time">00:00</span></p>
+    </div>
+
+    <div class="mt-8">
+      <video id="video" width="100%" height="auto" class="border-2 border-gray-300 rounded-lg" autoplay></video>
+    </div>
+
+    <div class="mt-6 text-center">
+      <p id="status" class="text-lg text-gray-700">Tunggu untuk memulai...</p>
+      <p id="stress-level" class="text-xl font-bold text-red-600"></p>
+    </div>
+
+    <div class="mt-6 text-center hidden" id="show-result-btn">
+      <a href="ReportPage.html" class="inline-block py-2 px-6 bg-green-600 text-white rounded-lg hover:bg-green-700 transition">Show Result</a>
+    </div>
+
+  </div>
+
+  <script src="cameraPage.js"></script>
+
+</body>
+</html>
